@@ -2029,3 +2029,32 @@ footer p {
         padding: 15px;
     }
 }
+/* EXPLORE SECTION BUTTON */
+
+.explore-button-container {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.explore-button {
+    display: inline-block;
+
+    background: #155f46;
+    color: white;
+
+    padding: 20px 30px;
+
+    border-radius: 8px;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.explore-button:hover {
+    background: #104b38;
+    transform: translateY(-3px);
+}
