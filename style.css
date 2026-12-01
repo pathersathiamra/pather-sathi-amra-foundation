@@ -1183,13 +1183,7 @@ footer p {
    SECTION-BASED NAVIGATION
 ===================================== */
 
-main > section {
-    display: none !important;
-}
 
-main > section.active-section {
-    display: block !important;
-}
 /* =========================================
    17. UPDATED TEAM SECTION
 ========================================= */
