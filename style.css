@@ -2086,4 +2086,76 @@ footer p {
     color: var(--dark);
     transform: translateY(-3px);
 }
+/* =====================================
+   MOBILE NAVIGATION – ALWAYS VISIBLE
+===================================== */
 
+@media (max-width: 768px) {
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap !important;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 4%;
+    }
+
+    .logo {
+        flex: 0 0 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    /* Hide hamburger menu */
+    #menu-toggle,
+    .menu-icon {
+        display: none !important;
+    }
+
+    /* Show all navigation links */
+    .nav-links {
+        display: flex !important;
+        position: static !important;
+        width: 100%;
+        flex-direction: row !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px 18px;
+        padding: 8px 0;
+        margin: 0;
+        background: transparent;
+        border: none;
+        box-shadow: none;
+    }
+
+    .nav-links li a {
+        display: inline-block;
+        padding: 5px 2px;
+        font-size: 13px;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+}
+/* =====================================
+   UNIFIED EXPLORE BUTTON DESIGN
+===================================== */
+
+.explore-button {
+    display: inline-block;
+    background: #145c43 !important;
+    color: #ffffff !important;
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.explore-button:hover {
+    background: #0c3d2d !important;
+    color: #ffffff !important;
+    transform: translateY(-3px);
+}
