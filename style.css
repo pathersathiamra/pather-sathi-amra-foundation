@@ -2086,193 +2086,186 @@ footer p {
     color: var(--dark);
     transform: translateY(-3px);
 }
-/* =====================================
-   MOBILE NAVIGATION – ALWAYS VISIBLE
-===================================== */
 
-@media (max-width: 768px) {
-
-    .navbar {
-        display: flex;
-        flex-wrap: wrap !important;
-        justify-content: center;
-        gap: 8px;
-        padding: 12px 4%;
-    }
-
-    .logo {
-        flex: 0 0 100%;
-        justify-content: center;
-        text-align: center;
-    }
-
-    /* Hide hamburger menu */
-    #menu-toggle,
-    .menu-icon {
-        display: none !important;
-    }
-
-    /* Show all navigation links */
-    .nav-links {
-        display: flex !important;
-        position: static !important;
-        width: 100%;
-        flex-direction: row !important;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        gap: 8px 18px;
-        padding: 8px 0;
-        margin: 0;
-        background: transparent;
-        border: none;
-        box-shadow: none;
-    }
-
-    .nav-links li a {
-        display: inline-block;
-        padding: 5px 2px;
-        font-size: 13px;
-        font-weight: 600;
-        white-space: nowrap;
-    }
-}
-/* =====================================
-   UNIFIED EXPLORE BUTTON DESIGN
-===================================== */
-
-.explore-button {
-    display: inline-block;
-    background: #145c43 !important;
-    color: #ffffff !important;
-    padding: 14px 28px;
-    border-radius: 5px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-    transition: all 0.3s ease;
-}
-
-.explore-button:hover {
-    background: #0c3d2d !important;
-    color: #ffffff !important;
-    transform: translateY(-3px);
-}
-
-/* =========================================
-   MODERN MOBILE NAVIGATION
+/* =========================================================
+   FINAL MOBILE NAVIGATION OVERRIDE
    Pather Sathi Amra Foundation
-========================================= */
+   Mobile: visible 3-column button grid
+   Desktop: existing desktop navigation is preserved
+========================================================= */
 
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
 
-    /* Navigation container */
-    .navbar {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 15px 12px 18px;
-        gap: 18px;
-        background: #ffffff;
+    /* Header and navigation layout */
+    header {
+        position: sticky;
+        top: 0;
+        width: 100%;
+        background: #ffffff !important;
+        box-shadow: 0 3px 14px rgba(0, 0, 0, 0.07) !important;
+        z-index: 1000;
+    }
+
+    header nav.navbar {
+        display: flex !important;
+        flex-direction: column !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        gap: 13px !important;
+        padding: 13px 12px 14px !important;
+        margin: 0 auto !important;
+        background: #ffffff !important;
     }
 
     /* Foundation logo and name */
-    .logo {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 12px;
-        text-decoration: none;
+    header nav.navbar > a.logo {
+        display: flex !important;
+        flex: 0 0 auto !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        gap: 10px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        color: #075b43 !important;
+        text-align: center !important;
+        white-space: normal !important;
+        text-decoration: none !important;
     }
 
-    .logo img {
-        width: 48px;
-        height: 48px;
-        object-fit: contain;
+    header nav.navbar > a.logo img {
+        display: block !important;
+        flex: 0 0 44px !important;
+        width: 44px !important;
+        height: 44px !important;
+        object-fit: contain !important;
     }
 
-    .logo span {
-        font-size: 17px;
-        font-weight: 700;
-        color: #075b43;
+    header nav.navbar > a.logo span {
+        display: block !important;
+        color: #075b43 !important;
+        font-size: 16px !important;
+        line-height: 1.25 !important;
+        font-weight: 800 !important;
+        letter-spacing: 0 !important;
     }
 
-    /* Remove hamburger menu */
-    #menu-toggle,
-    .menu-icon {
+    /* Hide the old hamburger controls */
+    header nav.navbar > #menu-toggle,
+    header nav.navbar > .menu-icon {
+        display: none !important;
+        visibility: hidden !important;
+    }
+
+    /* Navigation links: three columns, two rows */
+    header nav.navbar > ul.nav-links {
+        display: grid !important;
+        position: static !important;
+        inset: auto !important;
+        transform: none !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        flex: 0 0 auto !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        align-items: stretch !important;
+        justify-content: stretch !important;
+        gap: 8px !important;
+        width: 100% !important;
+        max-width: 480px !important;
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+        margin: 0 !important;
+        padding: 9px !important;
+        list-style: none !important;
+        background: #f0f7f3 !important;
+        border: 1px solid #e1eee6 !important;
+        border-radius: 14px !important;
+        box-shadow: none !important;
+    }
+
+    header nav.navbar > ul.nav-links > li {
+        display: block !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        text-align: center !important;
+    }
+
+    header nav.navbar > ul.nav-links > li > a {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        min-height: 42px !important;
+        height: 100% !important;
+        margin: 0 !important;
+        padding: 8px 3px !important;
+        color: #245b48 !important;
+        background: #ffffff !important;
+        border: 1px solid #e5eee8 !important;
+        border-radius: 9px !important;
+        box-shadow: 0 1px 3px rgba(20, 92, 67, 0.04) !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: 13px !important;
+        line-height: 1.2 !important;
+        font-weight: 700 !important;
+        text-align: center !important;
+        text-decoration: none !important;
+        white-space: nowrap !important;
+        transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease !important;
+    }
+
+    header nav.navbar > ul.nav-links > li > a:hover,
+    header nav.navbar > ul.nav-links > li > a:focus-visible,
+    header nav.navbar > ul.nav-links > li > a:active {
+        color: #ffffff !important;
+        background: #086548 !important;
+        border-color: #086548 !important;
+        box-shadow: 0 3px 9px rgba(8, 101, 72, 0.16) !important;
+        outline: none;
+    }
+}
+
+/* Compact phones */
+@media screen and (max-width: 380px) {
+    header nav.navbar {
+        gap: 10px !important;
+        padding: 11px 9px 12px !important;
+    }
+
+    header nav.navbar > a.logo img {
+        flex-basis: 40px !important;
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    header nav.navbar > a.logo span {
+        font-size: 14px !important;
+    }
+
+    header nav.navbar > ul.nav-links {
+        gap: 6px !important;
+        padding: 7px !important;
+    }
+
+    header nav.navbar > ul.nav-links > li > a {
+        min-height: 39px !important;
+        padding: 7px 2px !important;
+        font-size: 12px !important;
+    }
+}
+
+/* Keep the existing desktop navigation layout intact */
+@media screen and (min-width: 769px) {
+    header nav.navbar > #menu-toggle,
+    header nav.navbar > .menu-icon {
         display: none !important;
     }
-
-    /* Navigation links grid */
-    .nav-links {
-        display: grid !important;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 9px;
-        width: 100%;
-        max-width: 480px;
-        padding: 10px;
-        margin: 0;
-        list-style: none;
-        background: #f0f7f3;
-        border-radius: 14px;
-        box-sizing: border-box;
-    }
-
-    .nav-links li {
-        width: 100%;
-        margin: 0;
-        padding: 0;
-    }
-
-    /* Individual navigation buttons */
-    .nav-links li a {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 42px;
-        padding: 8px 4px;
-        box-sizing: border-box;
-        border-radius: 9px;
-        background: #ffffff;
-        color: #245b48;
-        font-size: 13px;
-        font-weight: 600;
-        text-decoration: none;
-        white-space: nowrap;
-        transition: all 0.25s ease;
-    }
-
-    /* Hover and tap effect */
-    .nav-links li a:hover,
-    .nav-links li a:focus-visible {
-        background: #086548;
-        color: #ffffff;
-        box-shadow: 0 3px 10px rgba(8, 101, 72, 0.15);
-    }
-
-    /* Remove extra navigation spacing */
-    header {
-        background: #ffffff;
-        box-shadow: 0 3px 14px rgba(0, 0, 0, 0.06);
-    }
 }
-
-/* Smaller mobile screens */
-@media (max-width: 380px) {
-
-    .logo span {
-        font-size: 15px;
-    }
-
-    .nav-links {
-        gap: 6px;
-        padding: 8px;
-    }
-
-    .nav-links li a {
-        font-size: 12px;
-        padding: 7px 2px;
-    }
-}
-
