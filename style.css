@@ -2269,3 +2269,32 @@ footer p {
         display: none !important;
     }
 }
+/* Technical Support */
+.technical-support {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e5eee9;
+}
+
+.technical-support h3 {
+    color: #006b50;
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.technical-support p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.technical-support a {
+    color: #006b50;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.technical-support a:hover {
+    color: #009b70;
+    text-decoration: underline;
+}
