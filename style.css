@@ -2327,3 +2327,12 @@ footer p {
     color: #009b70;
     text-decoration: underline;
 }
+/* Desktop Hero Image Fix */
+@media (min-width: 769px) {
+    .hero {
+        background-size: contain;
+        background-position: center;
+        background-color: #173d30;
+        background-repeat: no-repeat;
+    }
+}
