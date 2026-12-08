@@ -3,11 +3,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const menuToggle = document.getElementById("menu-toggle");
 
-  const navLinks = document.querySelectorAll(
-    '.nav-links a, .logo, .hero-button, .about-button, .explore-next-link, .join-button'
-);
+    const navLinks = document.querySelectorAll(
+        '.nav-links a, .logo, .hero-button, .about-button, .explore-next-link, .join-button'
+    );
 
     const sections = document.querySelectorAll("main > section");
+
+    // Detect mobile screen
+    function isMobile() {
+        return window.innerWidth <= 768;
+    }
 
     function showSection(sectionId, updateHistory = true) {
 
@@ -17,32 +22,46 @@ document.addEventListener("DOMContentLoaded", function () {
             return;
         }
 
-        // Hide every section first
+        // Desktop: show all sections
+        if (!isMobile()) {
+
+            sections.forEach(section => {
+                section.classList.add("active-section");
+                section.style.display = "";
+            });
+
+            if (updateHistory) {
+                history.pushState(null, "", "#" + sectionId);
+            }
+
+            selectedSection.scrollIntoView({ behavior: "smooth" });
+
+            return;
+        }
+
+        // Mobile: show only selected section
         sections.forEach(section => {
             section.classList.remove("active-section");
             section.style.display = "none";
         });
 
-        // Display only the selected section
         selectedSection.classList.add("active-section");
         selectedSection.style.display = "block";
 
-        // Close mobile dropdown
         if (menuToggle) {
             menuToggle.checked = false;
         }
 
-        // Update URL
         if (updateHistory) {
             history.pushState(null, "", "#" + sectionId);
         }
 
-        // Scroll to top
         window.scrollTo(0, 0);
     }
 
     // Navigation clicks
     navLinks.forEach(link => {
+
         link.addEventListener("click", function (event) {
 
             const href = this.getAttribute("href");
@@ -59,16 +78,50 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
         });
+
     });
 
     // Browser back and forward
     window.addEventListener("popstate", function () {
+
         const sectionId = window.location.hash.substring(1) || "home";
+
         showSection(sectionId, false);
+
     });
 
-    // Initial section
-    const initialSection = window.location.hash.substring(1) || "home";
-    showSection(initialSection, false);
+    // Initial setup
+    if (isMobile()) {
+
+        const initialSection = window.location.hash.substring(1) || "home";
+        showSection(initialSection, false);
+
+    } else {
+
+        sections.forEach(section => {
+            section.classList.add("active-section");
+            section.style.display = "";
+        });
+
+    }
+
+    // Handle screen resizing
+    window.addEventListener("resize", function () {
+
+        if (!isMobile()) {
+
+            sections.forEach(section => {
+                section.classList.add("active-section");
+                section.style.display = "";
+            });
+
+        } else {
+
+            const sectionId = window.location.hash.substring(1) || "home";
+            showSection(sectionId, false);
+
+        }
+
+    });
 
 });
