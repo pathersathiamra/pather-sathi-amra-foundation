@@ -2364,3 +2364,24 @@ a[href*="contact"].btn:hover {
     color: #ffffff !important;
     border-color: #004D3A !important;
 }
+/* =====================================
+   GREEN CTA BUTTONS
+===================================== */
+
+.explore-button,
+.join-button {
+    background: #006B50 !important;
+    background-color: #006B50 !important;
+    color: #ffffff !important;
+    border: 1px solid #006B50 !important;
+}
+
+/* Hover effect */
+
+.explore-button:hover,
+.join-button:hover {
+    background: #004D3A !important;
+    background-color: #004D3A !important;
+    color: #ffffff !important;
+    border-color: #004D3A !important;
+}
