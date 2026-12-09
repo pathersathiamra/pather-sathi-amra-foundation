@@ -2336,3 +2336,31 @@ footer p {
         background-repeat: no-repeat;
     }
 }
+/* Change all yellow CTA buttons to green */
+
+.join-community-btn,
+.contact-join-btn,
+.explore-team-btn,
+.btn-primary,
+.cta-button,
+a[href*="team"].btn,
+a[href*="contact"].btn {
+    background: #006B50 !important;
+    background-color: #006B50 !important;
+    color: #ffffff !important;
+    border-color: #006B50 !important;
+}
+
+/* Hover effect */
+.join-community-btn:hover,
+.contact-join-btn:hover,
+.explore-team-btn:hover,
+.btn-primary:hover,
+.cta-button:hover,
+a[href*="team"].btn:hover,
+a[href*="contact"].btn:hover {
+    background: #004D3A !important;
+    background-color: #004D3A !important;
+    color: #ffffff !important;
+    border-color: #004D3A !important;
+}
