@@ -2415,5 +2415,32 @@ a[href*="contact"].btn:hover {
         object-fit: contain !important;
     }
 }
+/* Fix team portrait cropping on desktop and mobile */
+.team-card img {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 4 / 5;
+    object-fit: contain !important;
+    object-position: center center;
+    max-height: none !important;
+}
 
+/* Desktop */
+@media (min-width: 769px) {
+    .team-card img {
+        height: auto !important;
+        aspect-ratio: 4 / 5;
+        object-fit: contain !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .team-card img {
+        height: auto !important;
+        aspect-ratio: 4 / 5;
+        object-fit: contain !important;
+    }
+}
 
