@@ -2386,4 +2386,13 @@ a[href*="contact"].btn:hover {
     border-color: #004D3A !important;
 }
 
+/* Preserve original 4:3 ratio for selected event images */
+.past-event-card img.preserve-ratio {
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    display: block;
+}
+
 
