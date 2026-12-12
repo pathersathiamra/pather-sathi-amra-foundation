@@ -2435,4 +2435,65 @@ a[href*="contact"].btn:hover {
     }
 }
 
+/* Foundation Location Map */
+.foundation-location {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+    text-align: center;
+}
+
+.location-heading h3 {
+    color: #145c43;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.location-heading p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.location-map {
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.location-map iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+}
+
+.map-directions {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #176047;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.map-directions:hover {
+    background: #dca735;
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .foundation-location {
+        padding: 16px;
+        margin: 30px 12px;
+    }
+
+    .location-map iframe {
+        height: 300px;
+    }
+}
+
+
 
