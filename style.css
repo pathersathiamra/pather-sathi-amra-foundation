@@ -2436,17 +2436,23 @@ a[href*="contact"].btn:hover {
 }
 
 
-/* Foundation Location Map */
+
+/* =====================================
+   FOUNDATION LOCATION MAP
+   Match Contact Card Grid Width
+===================================== */
+
 .foundation-location {
     width: 100%;
-    max-width: 650px;
+    max-width: 1100px;
     box-sizing: border-box;
     margin: 45px auto;
-    padding: 25px;
+    padding: 35px 25px;
     background: #ffffff;
-    border-radius: 22px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
     text-align: center;
+    border: 1px solid #e5eee7;
 }
 
 .location-heading h3 {
@@ -2492,20 +2498,13 @@ a[href*="contact"].btn:hover {
 /* Mobile Responsive */
 @media (max-width: 600px) {
     .foundation-location {
-        width: calc(100% - 84px);
-        max-width: 650px;
+        width: 100%;
+        max-width: 1100px;
         margin: 30px auto;
         padding: 25px;
-    }
-
-    .location-heading h3 {
-        font-size: 25px;
     }
 
     .location-map iframe {
         height: 300px;
     }
 }
-
-
-
