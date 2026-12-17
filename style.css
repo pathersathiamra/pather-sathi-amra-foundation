@@ -2508,3 +2508,19 @@ a[href*="contact"].btn:hover {
         height: 300px;
     }
 }
+.thank-you-section {
+    background-color: #ffffff;
+    color: #145D43;
+    border: 1px solid #145D43;
+    border-radius: 24px;
+    padding: 55px 35px;
+    text-align: center;
+}
+
+.thank-you-section h2 {
+    color: #145D43;
+}
+
+.thank-you-section p {
+    color: #145D43;
+}
